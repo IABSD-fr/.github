@@ -1,6 +1,6 @@
 # IABSD.fr
 
-## IABSD.fr is a fork of OpenBSD 8.0-beta that supports the same features as OpenBSD but with AI-enhanced patches for *ext4fs* and *bluetooth* accepted.
+## IABSD.fr is a fork of OpenBSD 8.0 that supports the same features as OpenBSD but with AI-enhanced patches for *filesystems* and *bluetooth* accepted.
 
 <img alt="IABSD.fr 1er Avril" src="https://www.iabsd.fr/static/_images/iabsd.fr.1080.jpg" style="width:100%"/>
 
