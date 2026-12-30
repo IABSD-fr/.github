@@ -8,6 +8,7 @@
  - Main website : <https://www.iabsd.fr>
  - Main git repository : <https://git.kmx.io/IABSD.fr>
  - Github : <https://github.com/IABSD-fr>
+ - Install IABSD in a Hyper-V virtual machine : [English](https://github.com/IABSD-fr/.github/blob/HEAD/docs/install-hyper-v.md), [français](https://github.com/IABSD-fr/.github/blob/HEAD/docs/install-hyper-v.fr.md)
 
 ### Mirrors
 
