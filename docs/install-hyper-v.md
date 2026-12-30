@@ -35,7 +35,8 @@ curl.exe -O https://ftp.iabsd.fr/pub/IABSD/0.1/amd64/install01.iso
 curl.exe -O https://ftp.iabsd.fr/pub/IABSD/0.1/amd64/SHA256
 ```
 
-The image is 833 MB. Check that it arrived intact:
+The image is 833 MB. The `0.1` address is a link to the latest development image (`snapshots`), so yours may be newer than the one
+used for this guide, dated December 26, 2026. Check that it arrived intact:
 
 ```powershell
 $expected = (Select-String -Path SHA256 -Pattern 'install01\.iso').Line.Split(' ')[-1]
