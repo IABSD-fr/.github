@@ -245,8 +245,9 @@ doas rcctl enable xenodm
 doas rcctl start xenodm
 ```
 
-After a few seconds, the window of the machine shows a login page, still with the OpenBSD logo. Enter your name and password: a
-clock and a terminal appear.
+After a few seconds, the window of the machine shows a login page, still with the OpenBSD logo. Everything is
+done from the keyboard: type your name, Enter, your password, Enter. A clock and a terminal appear. Do not click in this window
+without a reason: it keeps the Windows mouse, and the list below says how to get it back.
 
 ![Graphical login page](images/hyper-v/41-xenodm.png) ![cwm desktop with a terminal and a clock](images/hyper-v/43-cwm.png)
 
@@ -255,7 +256,8 @@ clock and a terminal appear.
 - **New terminal**: `Ctrl+Alt+Enter`, or `xterm &` in the first one. The window may open exactly on top of the previous one.
 - **Move a window**: hold `Alt` and drag it with the mouse.
 - **Log out**: `Ctrl+Alt+Shift+Q`, or `doas rcctl restart xenodm` over SSH.
-- **Get the Windows mouse back**: `Ctrl+Alt+Left arrow`, if it stays captured in the window of the machine.
+- **Get the Windows mouse back**: `Ctrl+Alt+Left arrow`, if it stays captured in the window of the machine. No effect? Some Intel
+  graphics drivers use these keys to rotate the screen. Press `Ctrl+Alt+Del`, then Esc.
 
 To go back to the text screen:
 

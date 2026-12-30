@@ -248,8 +248,9 @@ doas rcctl enable xenodm
 doas rcctl start xenodm
 ```
 
-Au bout de quelques secondes, la fenêtre de la machine affiche une page de connexion, encore au logo d'OpenBSD. Entrez votre nom
-et votre mot de passe : une horloge et un terminal apparaissent.
+Au bout de quelques secondes, la fenêtre de la machine affiche une page de connexion, encore au logo d'OpenBSD. Tout se
+fait au clavier : tapez votre nom, Entrée, votre mot de passe, Entrée. Une horloge et un terminal apparaissent. Ne cliquez pas dans
+cette fenêtre sans raison : elle garde la souris de Windows, et la liste ci-dessous dit comment la reprendre.
 
 ![Page de connexion graphique](images/hyper-v/41-xenodm.png) ![Bureau cwm avec un terminal et une horloge](images/hyper-v/43-cwm.png)
 
@@ -259,7 +260,8 @@ et votre mot de passe : une horloge et un terminal apparaissent.
   précédente.
 - **Déplacer une fenêtre** : touche `Alt` enfoncée, faites-la glisser à la souris.
 - **Fermer la session** : `Ctrl+Alt+Maj+Q`, ou `doas rcctl restart xenodm` depuis SSH.
-- **Récupérer la souris de Windows** : `Ctrl+Alt+Flèche gauche`, si elle reste prise dans la fenêtre de la machine.
+- **Récupérer la souris de Windows** : `Ctrl+Alt+Flèche gauche`, si elle reste prise dans la fenêtre de la machine. Sans effet ?
+  Certains pilotes graphiques Intel utilisent ces touches pour faire pivoter l'écran. Faites alors `Ctrl+Alt+Suppr`, puis Échap.
 
 Pour revenir à l'écran en mode texte :
 
